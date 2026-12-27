@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640" role="img" aria-labelledby="title desc">
+  <title id="title">PreetiSasmal ASCII model-card hero</title>
+  <desc id="desc">Animated ASCII neural-net terminal introducing Preeti as an AI engineer and builder based in Kolkata, India.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#22D3EE;#34D399;#A78BFA" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#34D399;#A78BFA;#22D3EE" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#122033" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="24" y="20" width="1132" height="600" rx="22"/>
+    </clipPath>
+    <clipPath id="left-panel">
+      <rect x="48" y="92" width="500" height="500" rx="16"/>
+    </clipPath>
+    <clipPath id="right-panel">
+      <rect x="568" y="92" width="564" height="500" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1180" height="640" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <rect x="24" y="20" width="1132" height="600" rx="22" fill="#0A101C" stroke="#1E293B"/>
+    <rect x="24" y="20" width="1132" height="600" fill="url(#grid)" opacity="0.35"/>
+
+    <rect x="24" y="20" width="1132" height="52" fill="#0F172A"/>
+    <circle cx="52" cy="46" r="6" fill="#F87171"/>
+    <circle cx="74" cy="46" r="6" fill="#FBBF24"/>
+    <circle cx="96" cy="46" r="6" fill="#34D399"/>
+    <text x="124" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94A3B8">checkpoint://PreetiSasmal/ai-engineer-builder</text>
+    <text x="978" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#22D3EE">kolkata · rag</text>
+    <rect x="24" y="70" width="1132" height="2" fill="url(#accent)"/>
+
+    <rect x="48" y="92" width="500" height="500" rx="16" fill="#10192B" stroke="#1E293B"/>
+    <g clip-path="url(#left-panel)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <text x="72" y="124" font-size="13" font-weight="700" fill="#A78BFA">nn.architecture  ·  ascii view</text>
+      <text x="72" y="146" font-size="12" fill="#64748B">input -&gt; hidden -&gt; retrieve -&gt; act</text>
+      <g font-size="13.5">
+      <text x="78" y="172" fill="#94A3B8" xml:space="preserve" opacity="0">     (in)       (hid)       (out)<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.00s" fill="freeze"/></text>
+      <text x="78" y="188" fill="#22D3EE" xml:space="preserve" opacity="0">       o          o           o<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.08s" fill="freeze"/></text>
+      <text x="78" y="204" fill="#22D3EE" xml:space="preserve" opacity="0">      /|\        /|\         /|\<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.16s" fill="freeze"/></text>
+      <text x="78" y="220" fill="#22D3EE" xml:space="preserve" opacity="0">     o-o-o      o-o-o       o-o-o<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.24s" fill="freeze"/></text>
+      <text x="78" y="236" fill="#22D3EE" xml:space="preserve" opacity="0">      \|/        \|/         \|/<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.32s" fill="freeze"/></text>
+      <text x="78" y="252" fill="#22D3EE" xml:space="preserve" opacity="0">       o          o           o<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.40s" fill="freeze"/></text>
+      <text x="78" y="268" fill="#A78BFA" xml:space="preserve" opacity="0">        \         |          /<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.48s" fill="freeze"/></text>
+      <text x="78" y="284" fill="#A78BFA" xml:space="preserve" opacity="0">         \        |         /<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.56s" fill="freeze"/></text>
+      <text x="78" y="300" fill="#A78BFA" xml:space="preserve" opacity="0">          '-------o--------'<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.64s" fill="freeze"/></text>
+      <text x="78" y="316" fill="#A78BFA" xml:space="preserve" opacity="0">               softmax<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.72s" fill="freeze"/></text>
+      <text x="78" y="332" fill="#E2E8F0" xml:space="preserve" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.80s" fill="freeze"/></text>
+      <text x="78" y="348" fill="#94A3B8" xml:space="preserve" opacity="0">  loss |<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.88s" fill="freeze"/></text>
+      <text x="78" y="364" fill="#A78BFA" xml:space="preserve" opacity="0">  1.0  | *<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.96s" fill="freeze"/></text>
+      <text x="78" y="380" fill="#A78BFA" xml:space="preserve" opacity="0">       |  *<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.04s" fill="freeze"/></text>
+      <text x="78" y="396" fill="#A78BFA" xml:space="preserve" opacity="0">  0.5  |   **<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.12s" fill="freeze"/></text>
+      <text x="78" y="412" fill="#A78BFA" xml:space="preserve" opacity="0">       |     ***<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.20s" fill="freeze"/></text>
+      <text x="78" y="428" fill="#A78BFA" xml:space="preserve" opacity="0">  0.1  |        ****____<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.28s" fill="freeze"/></text>
+      <text x="78" y="444" fill="#94A3B8" xml:space="preserve" opacity="0">       +---------------- t<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.36s" fill="freeze"/></text>
+      <text x="78" y="460" fill="#E2E8F0" xml:space="preserve" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.44s" fill="freeze"/></text>
+      <text x="78" y="476" fill="#34D399" xml:space="preserve" opacity="0">  [ok] tokenizer.ready<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.52s" fill="freeze"/></text>
+      <text x="78" y="492" fill="#34D399" xml:space="preserve" opacity="0">  [ok] rag.retriever.ready<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.60s" fill="freeze"/></text>
+      <text x="78" y="508" fill="#34D399" xml:space="preserve" opacity="0">  [ok] agent.router.ready<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.68s" fill="freeze"/></text>
+      <text x="78" y="524" fill="#FBBF24" xml:space="preserve" opacity="0">  [..] eval.harness.idle<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.76s" fill="freeze"/></text>
+      </g>
+    </g>
+
+    <rect x="568" y="92" width="564" height="500" rx="16" fill="#10192B" stroke="#1E293B"/>
+    <g clip-path="url(#right-panel)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <text x="592" y="124" font-size="13" font-weight="700" fill="#22D3EE">boot.log  ·  model card</text>
+      <text x="592" y="146" font-size="12" fill="#64748B">$ whoami --checkpoint latest</text>
+      <text x="592" y="172" fill="#22D3EE" font-size="13.4" font-weight="700" xml:space="preserve" opacity="0">$ load_checkpoint<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.40s" fill="freeze"/></text>
+      <text x="592" y="194" fill="#22D3EE" font-size="13.4" font-weight="700" xml:space="preserve" opacity="0">  PreetiSasmal/ai-engineer-builder<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.52s" fill="freeze"/></text>
+      <text x="592" y="216" fill="#34D399" font-size="13.4" font-weight="700" xml:space="preserve" opacity="0">&gt; identity.loaded<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.64s" fill="freeze"/></text>
+      <text x="592" y="238" fill="#E2E8F0" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.76s" fill="freeze"/></text>
+      <text x="592" y="260" fill="#F8FAFC" font-size="16" font-weight="700" xml:space="preserve" opacity="0">@PreetiCodeweb<animate attributeName="opacity" values="0;1" dur="0.22s" begin="0.88s" fill="freeze"/></text>
+      <text x="592" y="284" fill="#F8FAFC" font-size="16" font-weight="700" xml:space="preserve" opacity="0">AI ENGINEER &amp; BUILDER<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.00s" fill="freeze"/></text>
+      <text x="592" y="308" fill="#64748B" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">--------------------------------<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.12s" fill="freeze"/></text>
+      <text x="592" y="330" fill="#E2E8F0" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">location   : Kolkata, India<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.24s" fill="freeze"/></text>
+      <text x="592" y="352" fill="#E2E8F0" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">education  : B.Tech CS (AI &amp; ML), 2030<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.36s" fill="freeze"/></text>
+      <text x="592" y="374" fill="#E2E8F0" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">focus      : RAG systems + AI products<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.48s" fill="freeze"/></text>
+      <text x="592" y="396" fill="#E2E8F0" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">domains    : health · finance · research<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.60s" fill="freeze"/></text>
+      <text x="592" y="418" fill="#E2E8F0" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.72s" fill="freeze"/></text>
+      <text x="592" y="440" fill="#94A3B8" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">stack      : Python · FastAPI · React<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.84s" fill="freeze"/></text>
+      <text x="592" y="462" fill="#94A3B8" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">             LangChain · PyTorch · TF<animate attributeName="opacity" values="0;1" dur="0.22s" begin="1.96s" fill="freeze"/></text>
+      <text x="592" y="484" fill="#A78BFA" font-size="13.4" font-weight="500" xml:space="preserve" opacity="0">task       : retrieve -&gt; reason -&gt; ship<animate attributeName="opacity" values="0;1" dur="0.22s" begin="2.08s" fill="freeze"/></text>
+      <text x="592" y="506" fill="#34D399" font-size="13.4" font-weight="700" xml:space="preserve" opacity="0">status     : training on real projects<animate attributeName="opacity" values="0;1" dur="0.22s" begin="2.20s" fill="freeze"/></text>
+      <rect x="592" y="528" width="9" height="15" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="36" y="28" width="1108" height="4" rx="2" fill="#67E8F9" opacity="0.0" pointer-events="none">
+      <animate attributeName="y" values="28;600;28" dur="5.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.03;0.14;0.03" dur="5.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
