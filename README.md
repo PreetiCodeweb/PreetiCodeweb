@@ -37,16 +37,3 @@
     </td>
   </tr>
 </table>
-
-## Projects
-
-| project | notes |
-| --- | --- |
-| [OmniMind-](https://github.com/PreetiCodeweb/OmniMind-) | Universal AI memory layer across models |
-| [Polyglot_Scholar](https://github.com/PreetiCodeweb/Polyglot_Scholar) | Multilingual paper RAG with cited briefs · [live](https://polyglot-scholar.onrender.com) |
-| [LedgerMind](https://github.com/PreetiCodeweb/LedgerMind) | Financial desk with ML scores and a grounded assistant · [live](https://ledgermind-0f39.onrender.com) |
-| [AI-Hospital-Command-Center](https://github.com/PreetiCodeweb/AI-Hospital-Command-Center) | Hospital demand forecasting and resource optimization |
-| [DischargeLoop](https://github.com/PreetiCodeweb/DischargeLoop) | Discharge coordination, bed-state lifecycle, HL7 handoff |
-| [OmniPilot](https://github.com/PreetiCodeweb/OmniPilot) | Natural-language browser automation |
-| [AgentPay](https://github.com/PreetiCodeweb/AgentPay) | Shopping and payment control with policy checks |
-| [ARES](https://github.com/PreetiCodeweb/ARES) | Mars EVA routing and GO / CAUTION / NO-GO · [live](https://ares-frontend-nx96.onrender.com) |
